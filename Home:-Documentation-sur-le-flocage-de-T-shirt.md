@@ -1,6 +1,7 @@
-# Welcome to our wiki!
 
 # Introduction to documentation PRACTICE
+
+**Welcome to our wiki!**
 
 19/03/19
 * We discussed about what we wanted to document and decided to do a "flocage de T-shirt"
